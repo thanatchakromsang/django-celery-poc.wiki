@@ -7,3 +7,4 @@ Welcome to the celery_proof_of_concept wiki!
 ## Practical Usage
 
 * [Reproduce](Reproduce)
+* [Assign Task to Specific Queue](Assign-Task-to-Specific-Queue)
