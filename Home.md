@@ -6,4 +6,4 @@ Welcome to the celery_proof_of_concept wiki!
 
 ## Practical Usage
 
-* [Reproduce this in production](Reproduce)
+* [Reproduce](Reproduce)
